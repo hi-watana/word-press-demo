@@ -1,0 +1,72 @@
+# Ignore WordPress core files
+/wp-admin/
+/wp-includes/
+/wp-links-opml.php
+/wp-activate.php
+/wp-blog-header.php
+/wp-comments-post.php
+/wp-config-sample.php
+/wp-cron.php
+/wp-load.php
+/wp-login.php
+/wp-mail.php
+/wp-settings.php
+/wp-signup.php
+/wp-trackback.php
+/xmlrpc.php
+/index.php
+/readme.html
+/license.txt
+
+# Ignore sensitive configuration files
+wp-config.php
+.env
+.htaccess
+.user.ini
+php.ini
+
+# Ignore uploads directory
+/wp-content/uploads/
+
+# Ignore cache and log files
+/wp-content/cache/
+/wp-content/blogs.dir/
+/wp-content/upgrade/
+/wp-content/wflogs/
+/wp-content/w3tc-config/
+/wp-content/advanced-cache.php
+/wp-content/object-cache.php
+/wp-content/db.php
+/wp-content/wp-cache-config.php
+*.log
+error_log
+debug.log
+
+# Ignore common development and environment artifacts
+.DS_Store
+.vscode/
+.idea/
+npm-debug.log
+yarn-debug.log
+node_modules/
+vendor/
+composer.lock
+package-lock.json
+sitemap.xml
+sitemap.xml.gz
+*.sql
+*.sql.gz
+*.zip
+*.tar.gz
+*.bak
+*.backup
+*.dist
+
+# Ignore default themes
+/wp-content/themes/twentytwentyfive/
+/wp-content/themes/twentytwentyfour/
+/wp-content/themes/twentytwentythree/
+
+# Ignore default plugins
+/wp-content/plugins/hello.php
+/wp-content/plugins/akismet/
